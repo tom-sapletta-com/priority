@@ -1,0 +1,16 @@
+{
+  "artifactSha256": "sha256:0785aef6c125ae0666a971e41c7448996216c9609f5b907597f0480e7fd58c40",
+  "entryCount": 3,
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "ECOSYSTEM_OTHER_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:57247ffc862019e3dcaecbd92c3b844f55a686d00a1c807cdc3712be1f6e31d1",
+  "source": "registry/ecosystem-tools.registry.policy",
+  "specSha256": "sha256:2e256a3c46928d091df7e624b12156352b792285455d00fd29a6d37044df37e5",
+  "target": "registry/generated/ecosystem-other.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "subactor.io/ecosystem-tool-registry/other/v1"
+}

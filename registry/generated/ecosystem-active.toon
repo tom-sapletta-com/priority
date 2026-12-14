@@ -1,0 +1,15 @@
+# wellmanifest.registry/toon@1 projection=ECOSYSTEM_ACTIVE_V1 schema=subactor.io/ecosystem-tool-registry/active/v1
+entries[13]{id,uri,source_kind,effects}:
+  autogrammar/todo2code,artifact://autogrammar/todo2code,artifact,read
+  semcod/giton,artifact://semcod/giton,artifact,read
+  semcod/pyqual,artifact://semcod/pyqual,artifact,read
+  subactor/brand,artifact://subactor/brand,artifact,read
+  subactor/diagit,artifact://subactor/diagit,artifact,read
+  subactor/offer,artifact://subactor/offer,artifact,read
+  subactor/onedev-agent,artifact://subactor/onedev-agent,artifact,read
+  subactor/platform,artifact://subactor/platform,artifact,read
+  subactor/registry,artifact://subactor/registry,artifact,read
+  subactor/repair-agent,artifact://subactor/repair-agent,artifact,read
+  subactor/validator-agent,artifact://subactor/validator-agent,artifact,read
+  wellmanifest/git-lifecycle,artifact://wellmanifest/git-lifecycle,artifact,read
+  wellmanifest/new-project,artifact://wellmanifest/new-project,artifact,read
