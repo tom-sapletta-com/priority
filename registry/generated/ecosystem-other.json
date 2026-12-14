@@ -1,0 +1,59 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor/intent-contract-dsl-runtime",
+      "repository": "intent-contract-dsl-runtime",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:non-active"
+      ],
+      "uri": "artifact://subactor/intent-contract-dsl-runtime"
+    },
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "wellmanifest/offer",
+      "repository": "offer",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:non-active"
+      ],
+      "uri": "artifact://wellmanifest/offer"
+    },
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "wellmanifest/policy-dsl",
+      "repository": "policy-dsl",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:non-active"
+      ],
+      "uri": "artifact://wellmanifest/policy-dsl"
+    }
+  ],
+  "entry_count": 3,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "ECOSYSTEM_OTHER_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "registry/ecosystem-tools.registry.policy",
+  "spec_sha256": "sha256:2e256a3c46928d091df7e624b12156352b792285455d00fd29a6d37044df37e5",
+  "target_schema": "subactor.io/ecosystem-tool-registry/other/v1",
+  "ttl": null
+}

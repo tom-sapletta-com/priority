@@ -1,0 +1,209 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "autogrammar/todo2code",
+      "repository": "todo2code",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:active"
+      ],
+      "uri": "artifact://autogrammar/todo2code"
+    },
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "semcod/giton",
+      "repository": "giton",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:active"
+      ],
+      "uri": "artifact://semcod/giton"
+    },
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "semcod/pyqual",
+      "repository": "pyqual",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:active"
+      ],
+      "uri": "artifact://semcod/pyqual"
+    },
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor/brand",
+      "repository": "brand",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:active"
+      ],
+      "uri": "artifact://subactor/brand"
+    },
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor/diagit",
+      "repository": "diagit",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:active"
+      ],
+      "uri": "artifact://subactor/diagit"
+    },
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor/offer",
+      "repository": "offer",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:active"
+      ],
+      "uri": "artifact://subactor/offer"
+    },
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor/onedev-agent",
+      "repository": "onedev-agent",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:active"
+      ],
+      "uri": "artifact://subactor/onedev-agent"
+    },
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor/platform",
+      "repository": "platform",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:active"
+      ],
+      "uri": "artifact://subactor/platform"
+    },
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor/registry",
+      "repository": "registry",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:active"
+      ],
+      "uri": "artifact://subactor/registry"
+    },
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor/repair-agent",
+      "repository": "repair-agent",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:active"
+      ],
+      "uri": "artifact://subactor/repair-agent"
+    },
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor/validator-agent",
+      "repository": "validator-agent",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:active"
+      ],
+      "uri": "artifact://subactor/validator-agent"
+    },
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "wellmanifest/git-lifecycle",
+      "repository": "git-lifecycle",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:active"
+      ],
+      "uri": "artifact://wellmanifest/git-lifecycle"
+    },
+    {
+      "content_sha256": "sha256:64ef5c7ac7c424b5e12228309c087c6759f422c21e4511ba3ae2f6f387e86084",
+      "effects": [
+        "read"
+      ],
+      "id": "wellmanifest/new-project",
+      "repository": "new-project",
+      "source_id": "ECOSYSTEM_PROJECTS",
+      "source_kind": "artifact",
+      "source_path": "registry/ecosystem-tools.yaml",
+      "tags": [
+        "lifecycle:active"
+      ],
+      "uri": "artifact://wellmanifest/new-project"
+    }
+  ],
+  "entry_count": 13,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "ECOSYSTEM_ACTIVE_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "registry/ecosystem-tools.registry.policy",
+  "spec_sha256": "sha256:2e256a3c46928d091df7e624b12156352b792285455d00fd29a6d37044df37e5",
+  "target_schema": "subactor.io/ecosystem-tool-registry/active/v1",
+  "ttl": null
+}

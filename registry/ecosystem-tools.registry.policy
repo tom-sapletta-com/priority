@@ -1,0 +1,50 @@
+DOCUMENT PRIORITY_ECOSYSTEM_TOOLS_REGISTRY
+VERSION 1
+LANGUAGE EN
+MODE STRICT
+PURPOSE "Declarative Policy DSL v1.1 compilation partitioning ecosystem-tools.yaml by lifecycle"
+POLICY "wellmanifest.registry/policy/v1"
+
+SOURCE ECOSYSTEM_PROJECTS
+  KIND = "artifact"
+  ADAPTER = "json-entries@v1"
+  COLLECTION_KEY = "spec.projects"
+  ROOTS = ["registry/ecosystem-tools.yaml"]
+  SYMLINKS = "forbid"
+  PIN_MODE = "content-sha256"
+END
+
+PROJECTION ECOSYSTEM_ACTIVE_V1
+  SCHEMA = "subactor.io/ecosystem-tool-registry/active/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "registry/generated/ecosystem-active.json"
+  ALSO_EMIT = ["toon@1"]
+  HASHES = ["artifactSha256", "semanticSha256"]
+  SORT_BY = ["id"]
+END
+
+PROJECTION ECOSYSTEM_OTHER_V1
+  SCHEMA = "subactor.io/ecosystem-tool-registry/other/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "registry/generated/ecosystem-other.json"
+  HASHES = ["artifactSha256", "semanticSha256"]
+  SORT_BY = ["id"]
+END
+
+RULE PRIO-SEC-001 TYPE FORBIDDEN
+WHEN ENTRY.HAS_SECRET_LITERAL = TRUE OR ENTRY.IS_SYMLINK = TRUE
+FORBID INCLUDE
+DO RECORD REASON = "SECRET_OR_SYMLINK_FORBIDDEN"
+
+RULE PRIO-ACT-001 TYPE REQUIRED
+WHEN ENTRY.HAS_SECRET_LITERAL = FALSE AND ENTRY.IS_SYMLINK = FALSE AND ENTRY.LIFECYCLE = "active"
+DO INCLUDE TARGET = ECOSYSTEM_ACTIVE_V1 TAG = "lifecycle:active"
+
+RULE PRIO-OTH-001 TYPE REQUIRED
+WHEN ENTRY.HAS_SECRET_LITERAL = FALSE AND ENTRY.IS_SYMLINK = FALSE AND ENTRY.LIFECYCLE != "active"
+FORBID INCLUDE TARGET = ECOSYSTEM_ACTIVE_V1
+DO INCLUDE TARGET = ECOSYSTEM_OTHER_V1 TAG = "lifecycle:non-active"
+
+ASSERT UNIQUE(ECOSYSTEM_ACTIVE_V1, "id")
+ASSERT COUNT(ECOSYSTEM_ACTIVE_V1) >= 1
+ASSERT ALL_HAVE(ECOSYSTEM_ACTIVE_V1, ["source_id", "content_sha256", "id"])
